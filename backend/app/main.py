@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 from dotenv import load_dotenv
 
 from app.core.db.database import engine, get_db
+from app.routes.users import router as users_router
 
 load_dotenv()
 
@@ -26,12 +27,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"]
 )
-
-# --- ROUTERS - UNCOMMENT AS YOU BUILD THEM ---
-# from app.routers import quiz, question, user
-# app.include_router(quiz.router)
-# app.include_router(question.router)
-# app.include_router(user.router)
 
 @app.get("/")
 def get_root():
@@ -125,6 +120,8 @@ def health_status(db: Session = Depends(get_db)):
 
     return result
 
+app.include_router(users_router)
+
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
+    uvicorn.run("app.main:app", host="0.0.0.0", port=8000, reload=True)
