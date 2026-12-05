@@ -17,7 +17,7 @@ The application makes it easier to create online assessments and keep track of q
 
 ## Database Design / ER Diagram
 
-[ER Diagram](https://github.com/user-attachments/assets/db38c610-bd82-4871-b46b-b3bd65672f5f)
+![ER Diagram](https://github.com/user-attachments/assets/db38c610-bd82-4871-b46b-b3bd65672f5f)
 
 ### Relationships
 - users (1) -> quizzes (Many) : One user creates many quizzes
