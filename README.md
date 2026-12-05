@@ -64,5 +64,3 @@ Then open:
 To be added by frontend teammate. See frontend/README.md when available.
 
 ## Team
-- Backend: You
-- Frontend: Teammate
