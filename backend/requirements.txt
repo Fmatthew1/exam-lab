@@ -1,0 +1,5 @@
+fastapi[all]
+sqlalchemy
+python-dotenv
+pydantic
+pymysql
