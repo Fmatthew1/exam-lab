@@ -9,6 +9,10 @@ from dotenv import load_dotenv
 
 from app.core.db.database import engine, get_db
 from app.routes.users import router as users_router
+from app.core.db.base import Base
+from app.core.db.database import engine
+from app.models.users import User
+
 
 load_dotenv()
 
@@ -27,6 +31,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"]
 )
+
+Base.metadata.create_all(bind=engine)
+
 
 @app.get("/")
 def get_root():
