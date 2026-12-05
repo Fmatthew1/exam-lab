@@ -1,5 +1,6 @@
 from sqlalchemy.orm import Session
 from fastapi import HTTPException, status
+from typing import Optional
 
 from app.models.users import User
 from app.schemas.user import UserCreate, UserUpdate
@@ -14,8 +15,11 @@ def get_user_by_email(db: Session, email_address: str):
 def get_user_by_id(db: Session, user_id: int):
     return db.query(User).filter(User.id == user_id).first()
 
-def get_all_users(db: Session, skip: int = 0, limit: int = 100):
-    return db.query(User).offset(skip).limit(limit).all()
+def get_all_users(db: Session, skip: int = 0, limit: int = 100, role: Optional[str] = None):
+    query = db.query(User)
+    if role:
+        query = query.filter(User.role == role)
+    return query.offset(skip).limit(limit).all()
 
 def create_user(db: Session, user_data: UserCreate):
     # 1. Check duplicates - username must be unique
@@ -37,6 +41,7 @@ def create_user(db: Session, user_data: UserCreate):
         last_name=user_data.last_name,
         sex=user_data.sex,
         status=user_data.status,
+        role=user_data.role,
         hashed_password=hashed
     )
     db.add(new_user)
@@ -79,13 +84,13 @@ def login_user(db: Session, username: str, password: str):
     if not verify_password(password, user.hashed_password):
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid username or password")
 
-    
     return {
         "message": "Login successful",
         "user_id": user.id,
         "username": user.username,
         "email_address": user.email_address,
         "status": user.status,
+        "role": user.role,
         "access_token": "demo-token-12345",
         "token_type": "bearer"
-    }
+}
