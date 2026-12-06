@@ -3,7 +3,7 @@ from fastapi import HTTPException, status
 from typing import Optional
 
 from app.models.users import User
-from app.schemas.user import UserCreate, UserUpdate
+from app.schemas.users import UserCreate, UserUpdate
 from app.core.auth.security import hash_password, verify_password
 
 def get_user_by_username(db: Session, username: str):
