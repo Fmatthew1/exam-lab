@@ -11,6 +11,9 @@ from app.routes.users import router as users_router
 from app.routes.quizes import router as quizes_router
 from app.routes.questions import router as questions_router
 from app.routes.answer_options import router as answer_options_router
+from app.routes.quiz_attempts import router as quiz_attempts_router
+from app.routes.student_answers import router as student_answers_router
+
 
 from app.core.db.base import Base
 from app.core.db.database import engine, get_db
@@ -140,6 +143,8 @@ app.include_router(users_router)
 app.include_router(quizes_router)
 app.include_router(questions_router)
 app.include_router(answer_options_router)
+app.include_router(quiz_attempts_router)
+app.include_router(student_answers_router)
 
 if __name__ == "__main__":
     import uvicorn
