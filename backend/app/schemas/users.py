@@ -14,6 +14,7 @@ class UserBase(BaseModel):
     role: RoleType = Field(default="student", examples=["student"])
 
     model_config = ConfigDict(
+        from_attributes=True,
         json_schema_extra={
             "examples": [
                 {
@@ -61,6 +62,7 @@ class UserUpdate(BaseModel):
     password: Optional[str] = Field(None, min_length=8, max_length=72)
 
     model_config = ConfigDict(
+        from_attributes=True,
         json_schema_extra={
             "examples": [
                 {
@@ -105,6 +107,7 @@ class UserLogin(BaseModel):
     password: str = Field(..., examples=["my_password_123"])
 
     model_config = ConfigDict(
+        from_attributes=True,
         json_schema_extra={
             "examples": [
                 {
