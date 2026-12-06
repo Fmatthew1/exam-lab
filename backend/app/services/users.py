@@ -76,14 +76,13 @@ def delete_user(db: Session, user_id: int):
     db.commit()
     return user
 
+
 def login_user(db: Session, username: str, password: str):
     user = get_user_by_username(db, username)
     if not user:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid username or password")
-
     if not verify_password(password, user.hashed_password):
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid username or password")
-
     return {
         "message": "Login successful",
         "user_id": user.id,
@@ -91,6 +90,7 @@ def login_user(db: Session, username: str, password: str):
         "email_address": user.email_address,
         "status": user.status,
         "role": user.role,
-        "access_token": "demo-token-12345",
+        "access_token": str(user.id),
         "token_type": "bearer"
-}
+                            }
+                  
