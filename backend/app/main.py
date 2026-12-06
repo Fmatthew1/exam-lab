@@ -19,7 +19,7 @@ from app.core.db.base import Base
 from app.core.db.database import engine, get_db
 
 from app.models.users import User
-from app.models.quizzes import Quiz
+from app.models.quizes import Quiz
 from app.models.questions import Question
 from app.models.answer_options import AnswerOption
 from app.models.quiz_attempts import QuizAttempt
