@@ -90,7 +90,7 @@ def login_user(db: Session, username: str, password: str):
         "email_address": user.email_address,
         "status": user.status,
         "role": user.role,
-        "access_token": str(user.id),
+        "access_token": "DEMO-TOKEN",
         "token_type": "bearer"
-                            }
+    }
                   
