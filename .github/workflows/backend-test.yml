@@ -27,9 +27,27 @@ jobs:
           --health-retries=10
 
     env:
-      DATABASE_URL: mysql+pymysql://quiz_user:quizpassword@127.0.0.1:3306/quiz_test_db
-      SECRET_KEY: test-secret-key-for-ci-only
       PYTHONPATH: backend
+      SECRET_KEY: test-secret-key-for-ci-only
+      DATABASE_URL: mysql+pymysql://quiz_user:quizpassword@127.0.0.1:3306/quiz_test_db
+      DB_HOST: 127.0.0.1
+      DB_PORT: 3306
+      DB_USER: quiz_user
+      DB_PASSWORD: quizpassword
+      DB_NAME: quiz_test_db
+      MYSQL_HOST: 127.0.0.1
+      MYSQL_PORT: 3306
+      MYSQL_USER: quiz_user
+      MYSQL_PASSWORD: quizpassword
+      MYSQL_DATABASE: quiz_test_db
+      DATABASE_HOST: 127.0.0.1
+      DATABASE_PORT: 3306
+      DATABASE_USER: quiz_user
+      DATABASE_PASSWORD: quizpassword
+      DATABASE_NAME: quiz_test_db
+      DB_USERNAME: quiz_user
+      USERNAME: quiz_user
+      PASSWORD: quizpassword
 
     steps:
       - name: Checkout code
