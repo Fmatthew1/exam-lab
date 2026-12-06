@@ -1,6 +1,7 @@
-from fastapi import Depends, HTTPException, status
+7from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from sqlalchemy.orm import Session
+
 from app.core.db.database import get_db
 from app.services.users import get_user_by_id
 
@@ -8,7 +9,6 @@ security = HTTPBearer()
 
 def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security), db: Session = Depends(get_db)):
     # For demo: token = user_id, e.g. "1"
-    # Later tutor can replace this with real JWT decode, no router change needed
     try:
         user_id = int(credentials.credentials)
     except ValueError:
