@@ -30,6 +30,13 @@ def _check_can_edit_quiz_by_question(db: Session, question_id: int, requester_id
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="You can only edit your own quiz")
     return question
 
+def _set_only_one_correct(db: Session, question_id: int, correct_option_id: int):
+    # Set all other options for this question to False
+    db.query(AnswerOption).filter(
+        AnswerOption.question_id == question_id,
+        AnswerOption.id != correct_option_id
+    ).update({"is_correct": False})
+
 def create_option(db: Session, option_data: AnswerOptionCreate, requester_id: int):
     _check_can_edit_quiz_by_question(db, option_data.question_id, requester_id)
     new_option = AnswerOption(
@@ -38,6 +45,12 @@ def create_option(db: Session, option_data: AnswerOptionCreate, requester_id: in
         is_correct=option_data.is_correct
     )
     db.add(new_option)
+    db.flush()  # get new_option.id without committing yet
+
+    # If this new option is correct, unmark all others
+    if new_option.is_correct:
+        _set_only_one_correct(db, new_option.question_id, new_option.id)
+
     db.commit()
     db.refresh(new_option)
     return new_option
@@ -50,6 +63,11 @@ def update_option(db: Session, option_id: int, option_data: AnswerOptionUpdate, 
     data = option_data.model_dump(exclude_unset=True)
     for key, value in data.items():
         setattr(option, key, value)
+
+    # If this option is now marked correct, unmark all others
+    if data.get("is_correct") is True:
+        _set_only_one_correct(db, option.question_id, option.id)
+
     db.commit()
     db.refresh(option)
     return option
