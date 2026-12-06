@@ -38,12 +38,12 @@ The application makes it easier to create online assessments and keep track of q
 - student_answers
 
 ## Project Structure
-- frontend/ - Frontend application (in progress by teammate)
+- frontend/ - Html5, CSS3, JavaScript, see frontend/ReadME.md for setup
 - backend/ - FastAPI backend, see backend/README.md for setup
 
 ## Tech Stack
 - Backend: FastAPI + SQLAlchemy + MySQL (TiDB Cloud)
-- Frontend: To be added by frontend teammate
+- Frontend: HTML5, CSS3, JavaScript
 - Auth: bcrypt password hashing
 - Package Manager: UV or PIP
 
@@ -61,6 +61,5 @@ Then open:
     http://127.0.0.1:8000/docs
 
 ### Frontend
-To be added by frontend teammate. See frontend/README.md when available.
+Full setup is in frontend/README.md 
 
-## Team
