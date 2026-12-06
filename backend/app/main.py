@@ -7,13 +7,13 @@ from sqlalchemy import text, inspect
 from sqlalchemy.orm import Session
 from dotenv import load_dotenv
 
-from app.core.db.database import engine, get_db
 from app.routes.users import router as users_router
 from app.routes.quizes import router as quizes_router
 from app.routes.questions import router as questions_router
+from app.routes.answer_options import router as answer_options_router
 
 from app.core.db.base import Base
-from app.core.db.database import engine
+from app.core.db.database import engine, get_db
 
 from app.models.users import User
 from app.models.quizzes import Quiz
@@ -139,6 +139,7 @@ def health_status(db: Session = Depends(get_db)):
 app.include_router(users_router)
 app.include_router(quizes_router)
 app.include_router(questions_router)
+app.include_router(answer_options_router)
 
 if __name__ == "__main__":
     import uvicorn
