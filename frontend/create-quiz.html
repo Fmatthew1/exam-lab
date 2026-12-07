@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Quiz - QuizMaster</title>
+</head>
+<body>
+
+    <header>
+        <h1>QuizMaster</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="quizzes.html">Available Quizzes</a>
+            <a href="create-quiz.html">Create Quiz</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Create a New Quiz</h2>
+
+        <p>Fill in the details below to create your quiz.</p>
+
+        <form action="#" method="post">
+
+            <section>
+                <h3>Quiz Information</h3>
+
+                <label for="quiz_title">Quiz Title:</label>
+                <input
+                    type="text"
+                    id="quiz_title"
+                    name="quiz_title"
+                    placeholder="Enter quiz title"
+                    required
+                >
+
+                <br><br>
+
+                <label for="quiz_description">Quiz Description:</label>
+                <textarea
+                    id="quiz_description"
+                    name="quiz_description"
+                    rows="4"
+                    placeholder="Describe what this quiz is about"
+                    required
+                ></textarea>
+            </section>
+
+            <hr>
+
+            <section>
+                <h3>Question 1</h3>
+
+                <label for="question_text">Enter Question:</label>
+                <textarea
+                    id="question_text"
+                    name="question_text"
+                    rows="3"
+                    placeholder="Write your question here"
+                    required
+                ></textarea>
+
+                <h4>Answer Options</h4>
+
+                <label for="option_a">Option A:</label>
+                <input
+                    type="text"
+                    id="option_a"
+                    name="option_a"
+                    placeholder="Enter option A"
+                    required
+                >
+
+                <br><br>
+
+                <label for="option_b">Option B:</label>
+                <input
+                    type="text"
+                    id="option_b"
+                    name="option_b"
+                    placeholder="Enter option B"
+                    required
+                >
+
+                <br><br>
+
+                <label for="option_c">Option C:</label>
+                <input
+                    type="text"
+                    id="option_c"
+                    name="option_c"
+                    placeholder="Enter option C"
+                    required
+                >
+
+                <br><br>
+
+                <label for="option_d">Option D:</label>
+                <input
+                    type="text"
+                    id="option_d"
+                    name="option_d"
+                    placeholder="Enter option D"
+                    required
+                >
+
+                <h4>Select the Correct Answer</h4>
+
+                <input
+                    type="radio"
+                    id="correct_a"
+                    name="correct_answer"
+                    value="A"
+                    required
+                >
+                <label for="correct_a">Option A</label>
+
+                <br>
+
+                <input
+                    type="radio"
+                    id="correct_b"
+                    name="correct_answer"
+                    value="B"
+                >
+                <label for="correct_b">Option B</label>
+
+                <br>
+
+                <input
+                    type="radio"
+                    id="correct_c"
+                    name="correct_answer"
+                    value="C"
+                >
+                <label for="correct_c">Option C</label>
+
+                <br>
+
+                <input
+                    type="radio"
+                    id="correct_d"
+                    name="correct_answer"
+                    value="D"
+                >
+                <label for="correct_d">Option D</label>
+
+            </section>
+
+            <br>
+
+            <button type="submit">Create Quiz</button>
+
+        </form>
+
+        <br>
+
+        <a href="quizzes.html">Back to Available Quizzes</a>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 QuizMaster. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
