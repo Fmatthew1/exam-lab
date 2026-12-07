@@ -65,6 +65,13 @@ Open in your browser:
 
 You should see the Swagger UI. Test Register -> Login -> Create Quiz.
 
+### 6. Run the backend tests
+Activate the backend virtual environment, then run:
+
+    python -m pytest
+
+The test suite uses an in-memory SQLite database and does not connect to the configured MySQL database.
+
 ## Common Issues
 - If `uv` is not recognized on Windows, close and reopen PowerShell after installing UV, or use PIP option.
 - If python is not recognized on Windows, use py -m venv .venv instead of python -m venv .venv.

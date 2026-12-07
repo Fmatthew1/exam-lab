@@ -97,7 +97,7 @@ def health_status(db: Session = Depends(get_db)):
         db.execute(text("CREATE TEMPORARY TABLE health_check_test (id INT)"))
         db.execute(text("INSERT INTO health_check_test VALUES (1)"))
         result = db.execute(text("SELECT * FROM health_check_test")).fetchone()
-        db.execute(text("DROP TEMPORARY TABLE health_check_test"))
+        db.execute(text("DROP TABLE health_check_test"))
         db.commit()
 
         if result:
@@ -113,7 +113,7 @@ def health_status(db: Session = Depends(get_db)):
     try:
         inspector = inspect(engine)
         existing_tables = inspector.get_table_names()
-        expected_tables = ["users", "quizes", "questions", "answer_options", "quiz_attempts", "student_answers"]
+        expected_tables = ["users", "quizzes", "questions", "answer_options", "quiz_attempts", "student_answers"]
         missing = [t for t in expected_tables if t not in existing_tables]
 
         if not missing:
