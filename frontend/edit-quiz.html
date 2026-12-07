@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Quiz - QuizMaster</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>QuizMaster</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="quizzes.html">Available Quizzes</a></li>
+                <li><a href="create-quiz.html">Create Quiz</a></li>
+                <li><a href="my-attempts.html">My Attempts</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Edit Existing Quiz</h2>
+
+            <p>
+                Update your quiz information, questions,
+                and answer options below.
+            </p>
+        </section>
+
+        <section>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Quiz Information</legend>
+
+                    <div>
+                        <label for="quiz-title">Quiz Title:</label>
+                        <input
+                            type="text"
+                            id="quiz-title"
+                            name="quiz_title"
+                            value="Python Fundamentals"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="quiz-description">
+                            Quiz Description:
+                        </label>
+
+                        <textarea
+                            id="quiz-description"
+                            name="quiz_description"
+                            rows="4"
+                            required
+                        >Test your knowledge of Python programming.</textarea>
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="time-limit">
+                            Time Limit (Minutes):
+                        </label>
+
+                        <input
+                            type="number"
+                            id="time-limit"
+                            name="time_limit"
+                            value="30"
+                            min="1"
+                            required
+                        >
+                    </div>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Question 1</legend>
+
+                    <div>
+                        <label for="question-1">
+                            Question:
+                        </label>
+
+                        <textarea
+                            id="question-1"
+                            name="question_1"
+                            rows="3"
+                            required
+                        >What is Python?</textarea>
+                    </div>
+
+                    <br>
+
+                    <p>Answer Options:</p>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q1-option-a"
+                            name="correct_answer_1"
+                            value="A"
+                            checked
+                        >
+
+                        <label for="q1-option-a">
+                            Option A
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_1_a"
+                            value="A programming language"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q1-option-b"
+                            name="correct_answer_1"
+                            value="B"
+                        >
+
+                        <label for="q1-option-b">
+                            Option B
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_1_b"
+                            value="A database"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q1-option-c"
+                            name="correct_answer_1"
+                            value="C"
+                        >
+
+                        <label for="q1-option-c">
+                            Option C
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_1_c"
+                            value="An operating system"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q1-option-d"
+                            name="correct_answer_1"
+                            value="D"
+                        >
+
+                        <label for="q1-option-d">
+                            Option D
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_1_d"
+                            value="A web browser"
+                            required
+                        >
+                    </div>
+
+                    <p>
+                        Select the radio button beside the correct answer.
+                    </p>
+
+                    <button type="button">
+                        Remove Question
+                    </button>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+
+                    <legend>Question 2</legend>
+
+                    <div>
+                        <label for="question-2">
+                            Question:
+                        </label>
+
+                        <textarea
+                            id="question-2"
+                            name="question_2"
+                            rows="3"
+                            required
+                        >Which keyword is used to define a function in Python?</textarea>
+                    </div>
+
+                    <br>
+
+                    <p>Answer Options:</p>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q2-option-a"
+                            name="correct_answer_2"
+                            value="A"
+                        >
+
+                        <label for="q2-option-a">
+                            Option A
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_2_a"
+                            value="function"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q2-option-b"
+                            name="correct_answer_2"
+                            value="B"
+                            checked
+                        >
+
+                        <label for="q2-option-b">
+                            Option B
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_2_b"
+                            value="def"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q2-option-c"
+                            name="correct_answer_2"
+                            value="C"
+                        >
+
+                        <label for="q2-option-c">
+                            Option C
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_2_c"
+                            value="define"
+                            required
+                        >
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="q2-option-d"
+                            name="correct_answer_2"
+                            value="D"
+                        >
+
+                        <label for="q2-option-d">
+                            Option D
+                        </label>
+
+                        <input
+                            type="text"
+                            name="option_2_d"
+                            value="func"
+                            required
+                        >
+                    </div>
+
+                    <p>
+                        Select the radio button beside the correct answer.
+                    </p>
+
+                    <button type="button">
+                        Remove Question
+                    </button>
+
+                </fieldset>
+
+                <br>
+
+                <div>
+                    <button type="button">
+                        Add Another Question
+                    </button>
+                </div>
+
+                <br>
+
+                <div>
+                    <button type="submit">
+                        Save Changes
+                    </button>
+
+                    <a href="quizzes.html">
+                        Cancel
+                    </a>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 QuizMaster. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
