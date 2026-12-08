@@ -552,3 +552,146 @@ main section:nth-of-type(2) article a:hover {
 }
 
 
+/* =================================
+   CSS TASK 6 - QUIZ ASSESSMENT PAGE
+   ================================= */
+
+/* Quiz heading */
+main > h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Quiz description */
+main > p {
+    line-height: 1.7;
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+/* Quiz instructions */
+main > ul {
+    background-color: #eff6ff;
+    padding: 20px 20px 20px 40px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    line-height: 1.8;
+    color: #334155;
+}
+
+/* Horizontal separators */
+main > hr,
+form > hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+/* Individual question sections */
+form section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Question headings */
+form section h3 {
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+/* Question text */
+form section p {
+    color: #334155;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Radio buttons */
+form section input[type="radio"] {
+    accent-color: #1e40af;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Answer labels */
+form section label {
+    color: #475569;
+    cursor: pointer;
+    line-height: 2;
+}
+
+/* Answer hover effect */
+form section label:hover {
+    color: #1e40af;
+}
+
+/* Keyboard focus */
+form section input[type="radio"]:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 3px;
+}
+
+/* Submit button */
+form button[type="submit"] {
+    background-color: #1e40af;
+    color: #ffffff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Submit button hover */
+form button[type="submit"]:hover {
+    background-color: #1e3a8a;
+}
+
+/* Back link */
+main > a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main > a:hover {
+    text-decoration: underline;
+}
+
+/* Tablet screens */
+@media screen and (max-width: 768px) {
+    form section {
+        padding: 20px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 480px) {
+    form section {
+        padding: 15px;
+    }
+
+    form button[type="submit"] {
+        width: 100%;
+    }
+
+    main > ul {
+        padding-left: 35px;
+    }
+}
+
+
+
