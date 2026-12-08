@@ -7,7 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Login to your QuizMaster account">
     <title>Login | ExamLab</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script type="module" src="accounts.js"></script>
 </head>
 
 <body>
@@ -41,45 +42,25 @@
             </p>
 
             <!-- Login Form -->
-            <form action="#" method="post">
+            <form id="login-form" method="post">
 
-                <!-- Email Address -->
                 <div>
-
-                    <label for="email">Email Address:</label>
-
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Enter your email address"
-                        required
-                    >
-
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username"
+                           autocomplete="username" required>
                 </div>
 
-                <!-- Password -->
                 <div>
-
-                    <label for="password">Password:</label>
-
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        placeholder="Enter your password"
-                        required
-                    >
-
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password"
+                           autocomplete="current-password" required>
                 </div>
 
-                <!-- Login Button -->
-                <div>
-
-                    <button type="submit">Login</button>
-
+                <div class="form-actions">
+                    <button type="submit" disabled>Login</button>
                 </div>
 
+                <p id="page-status" role="status" hidden></p>
             </form>
 
             <!-- Registration Link -->

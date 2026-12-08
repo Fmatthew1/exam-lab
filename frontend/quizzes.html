@@ -7,7 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Browse available quizzes on QuizMaster">
     <title>Available Quizzes | ExamLab</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script type="module" src="quiz-list.js"></script>
 </head>
 
 <body>
@@ -50,64 +51,13 @@
 
             <h2>Explore Quizzes</h2>
 
-            <!-- Quiz 1 -->
-            <article>
-
-                <h3>Introduction to Python</h3>
-
-                <p>
-                    Test your understanding of Python programming,
-                    including variables, data types and conditional statements.
-                </p>
-
-                <p>Number of Questions: 10</p>
-
-                <p>Subject: Programming</p>
-
-                <a href="take-quiz.html">Take This Quiz</a>
-
-            </article>
-
-            <!-- Quiz 2 -->
-            <article>
-
-                <h3>HTML Fundamentals</h3>
-
-                <p>
-                    Test your knowledge of HTML elements,
-                    attributes, forms and webpage structure.
-                </p>
-
-                <p>Number of Questions: 15</p>
-
-                <p>Subject: Web Development</p>
-
-                <a href="take-quiz.html">Take This Quiz</a>
-
-            </article>
-
-            <!-- Quiz 3 -->
-            <article>
-
-                <h3>Database Fundamentals</h3>
-
-                <p>
-                    Assess your knowledge of databases,
-                    MySQL, tables and SQL commands.
-                </p>
-
-                <p>Number of Questions: 12</p>
-
-                <p>Subject: Database Management</p>
-
-                <a href="take-quiz.html">Take This Quiz</a>
-
-            </article>
+            <p id="page-status" role="status">Loading quizzes...</p>
+            <div id="quiz-list"></div>
 
         </section>
 
         <!-- Quiz Creation Section -->
-        <section>
+        <section id="quiz-creation">
 
             <h2>Want to Create Your Own Quiz?</h2>
 

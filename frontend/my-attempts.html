@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Attempts - ExamLab</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script type="module" src="attempts.js"></script>
 </head>
 
 <body>
@@ -38,7 +39,9 @@
         <section>
             <h3>Attempt History</h3>
 
-            <table border="1">
+            <p id="page-status" role="status" hidden></p>
+
+            <table id="attempt-table" border="1" hidden>
 
                 <thead>
                     <tr>
@@ -51,42 +54,7 @@
                     </tr>
                 </thead>
 
-                <tbody>
-
-                    <tr>
-                        <td>1</td>
-                        <td>Python Fundamentals</td>
-                        <td>December 1, 2026</td>
-                        <td>8/10</td>
-                        <td>80%</td>
-                        <td>
-                            <a href="results.html">View Result</a>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>2</td>
-                        <td>HTML Basics</td>
-                        <td>December 3, 2026</td>
-                        <td>9/10</td>
-                        <td>90%</td>
-                        <td>
-                            <a href="results.html">View Result</a>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>3</td>
-                        <td>CSS Fundamentals</td>
-                        <td>December 5, 2026</td>
-                        <td>6/10</td>
-                        <td>60%</td>
-                        <td>
-                            <a href="results.html">View Result</a>
-                        </td>
-                    </tr>
-
-                </tbody>
+                <tbody id="attempt-rows"></tbody>
 
             </table>
 

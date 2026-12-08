@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz Results - ExamLab</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script type="module" src="attempts.js"></script>
 </head>
 <body>
 
@@ -28,46 +29,35 @@
 
         <h2>Quiz Results</h2>
 
-        <p>Congratulations! You have completed your quiz.</p>
+        <p id="page-status" role="status" hidden></p>
 
-        <!-- Quiz Information -->
-        <section>
-            <h3>Introduction to Python Quiz</h3>
+        <div id="result-details" hidden>
+            <section>
+                <h3 id="result-title"></h3>
 
-            <p><strong>Student Name:</strong> Student Name</p>
-            <p><strong>Quiz Status:</strong> Completed</p>
-        </section>
+                <p><strong>Student</strong> <span id="result-student"></span></p>
+                <p><strong>Date Taken</strong> <span id="result-date"></span></p>
+            </section>
 
-        <hr>
+            <hr>
 
-        <!-- Score Summary -->
-        <section>
-            <h3>Your Performance</h3>
+            <section>
+                <h3>Your Performance</h3>
 
-            <p><strong>Total Score:</strong> 2 / 3</p>
+                <p><strong>Total Score</strong> <span id="result-score"></span></p>
+                <p><strong>Percentage</strong> <span id="result-percent"></span></p>
+                <p><strong>Correct Answers</strong> <span id="result-correct"></span></p>
+                <p><strong>Incorrect Answers</strong> <span id="result-incorrect"></span></p>
+                <p><strong>Questions Attempted</strong> <span id="result-answered"></span></p>
+            </section>
 
-            <p><strong>Percentage:</strong> 67%</p>
+            <hr>
 
-            <p><strong>Correct Answers:</strong> 2</p>
-
-            <p><strong>Incorrect Answers:</strong> 1</p>
-
-            <p><strong>Questions Attempted:</strong> 3</p>
-        </section>
-
-        <hr>
-
-        <!-- Performance Feedback -->
-        <section>
-            <h3>Performance Summary</h3>
-
-            <p>
-                Good effort! You have demonstrated a basic understanding
-                of Python programming. Keep practising to improve your score.
-            </p>
-        </section>
-
-        <hr>
+            <section>
+                <h3>Answer Review</h3>
+                <div id="answer-review"></div>
+            </section>
+        </div>
 
         <!-- Navigation Links -->
         <section>

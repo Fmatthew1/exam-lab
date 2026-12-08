@@ -6,7 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Quiz - ExamLab</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script type="module" src="quiz-editor.js"></script>
 </head>
 
 <body>
@@ -38,319 +39,42 @@
 
         <section>
 
-            <form action="#" method="post">
+            <p id="page-status" role="status" hidden></p>
 
+            <form id="quiz-form" data-mode="edit" method="post" hidden>
                 <fieldset>
-
                     <legend>Quiz Information</legend>
 
-                    <div>
-                        <label for="quiz-title">Quiz Title:</label>
-                        <input
-                            type="text"
-                            id="quiz-title"
-                            name="quiz_title"
-                            value="Python Fundamentals"
-                            required
-                        >
+                    <label for="quiz-title">Quiz Title</label>
+                    <input type="text" id="quiz-title" name="title" maxlength="200" required>
+
+                    <label for="quiz-description">Quiz Description (optional)</label>
+                    <textarea id="quiz-description" name="description" rows="4"></textarea>
+
+                    <div class="form-actions">
+                        <button type="submit" disabled>Save Changes</button>
+                        <button id="delete-quiz" class="btn-danger" type="button">Delete Quiz</button>
+                        <a href="quizzes.html">Cancel</a>
                     </div>
-
-                    <br>
-
-                    <div>
-                        <label for="quiz-description">
-                            Quiz Description:
-                        </label>
-
-                        <textarea
-                            id="quiz-description"
-                            name="quiz_description"
-                            rows="4"
-                            required
-                        >Test your knowledge of Python programming.</textarea>
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <label for="time-limit">
-                            Time Limit (Minutes):
-                        </label>
-
-                        <input
-                            type="number"
-                            id="time-limit"
-                            name="time_limit"
-                            value="30"
-                            min="1"
-                            required
-                        >
-                    </div>
-
                 </fieldset>
-
-                <br>
-
-                <fieldset>
-
-                    <legend>Question 1</legend>
-
-                    <div>
-                        <label for="question-1">
-                            Question:
-                        </label>
-
-                        <textarea
-                            id="question-1"
-                            name="question_1"
-                            rows="3"
-                            required
-                        >What is Python?</textarea>
-                    </div>
-
-                    <br>
-
-                    <p>Answer Options:</p>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q1-option-a"
-                            name="correct_answer_1"
-                            value="A"
-                            checked
-                        >
-
-                        <label for="q1-option-a">
-                            Option A
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_1_a"
-                            value="A programming language"
-                            required
-                        >
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q1-option-b"
-                            name="correct_answer_1"
-                            value="B"
-                        >
-
-                        <label for="q1-option-b">
-                            Option B
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_1_b"
-                            value="A database"
-                            required
-                        >
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q1-option-c"
-                            name="correct_answer_1"
-                            value="C"
-                        >
-
-                        <label for="q1-option-c">
-                            Option C
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_1_c"
-                            value="An operating system"
-                            required
-                        >
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q1-option-d"
-                            name="correct_answer_1"
-                            value="D"
-                        >
-
-                        <label for="q1-option-d">
-                            Option D
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_1_d"
-                            value="A web browser"
-                            required
-                        >
-                    </div>
-
-                    <p>
-                        Select the radio button beside the correct answer.
-                    </p>
-
-                    <button type="button">
-                        Remove Question
-                    </button>
-
-                </fieldset>
-
-                <br>
-
-                <fieldset>
-
-                    <legend>Question 2</legend>
-
-                    <div>
-                        <label for="question-2">
-                            Question:
-                        </label>
-
-                        <textarea
-                            id="question-2"
-                            name="question_2"
-                            rows="3"
-                            required
-                        >Which keyword is used to define a function in Python?</textarea>
-                    </div>
-
-                    <br>
-
-                    <p>Answer Options:</p>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q2-option-a"
-                            name="correct_answer_2"
-                            value="A"
-                        >
-
-                        <label for="q2-option-a">
-                            Option A
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_2_a"
-                            value="function"
-                            required
-                        >
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q2-option-b"
-                            name="correct_answer_2"
-                            value="B"
-                            checked
-                        >
-
-                        <label for="q2-option-b">
-                            Option B
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_2_b"
-                            value="def"
-                            required
-                        >
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q2-option-c"
-                            name="correct_answer_2"
-                            value="C"
-                        >
-
-                        <label for="q2-option-c">
-                            Option C
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_2_c"
-                            value="define"
-                            required
-                        >
-                    </div>
-
-                    <br>
-
-                    <div>
-                        <input
-                            type="radio"
-                            id="q2-option-d"
-                            name="correct_answer_2"
-                            value="D"
-                        >
-
-                        <label for="q2-option-d">
-                            Option D
-                        </label>
-
-                        <input
-                            type="text"
-                            name="option_2_d"
-                            value="func"
-                            required
-                        >
-                    </div>
-
-                    <p>
-                        Select the radio button beside the correct answer.
-                    </p>
-
-                    <button type="button">
-                        Remove Question
-                    </button>
-
-                </fieldset>
-
-                <br>
-
-                <div>
-                    <button type="button">
-                        Add Another Question
-                    </button>
-                </div>
-
-                <br>
-
-                <div>
-                    <button type="submit">
-                        Save Changes
-                    </button>
-
-                    <a href="quizzes.html">
-                        Cancel
-                    </a>
-                </div>
-
             </form>
 
+        </section>
+
+        <section id="question-editor" hidden>
+            <h3>Questions</h3>
+
+            <div id="question-list"></div>
+
+            <form id="add-question" method="post">
+                <label for="new-question">Question Text</label>
+                <textarea id="new-question" name="question_text" rows="3"
+                          maxlength="500" required></textarea>
+                <div class="form-actions">
+                    <button type="submit" disabled>Add Question</button>
+                </div>
+                <p id="question-status" role="status" hidden></p>
+            </form>
         </section>
 
     </main>
