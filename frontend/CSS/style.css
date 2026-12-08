@@ -198,6 +198,25 @@ form {
     width: 100%;
 }
 
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.quiz-editor-row,
+#question-list > fieldset,
+#quiz-questions > fieldset,
+#quiz-list > article {
+    margin-bottom: 15px;
+}
+
+.quiz-editor-row > label:first-child {
+    display: block;
+}
+
 fieldset {
     border: 1px solid #d1d5db;
     border-radius: 8px;
