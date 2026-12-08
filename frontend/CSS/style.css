@@ -257,7 +257,7 @@ textarea {
 }
 
 
-/* 8. BUTTON STYLING */
+/* BUTTON STYLING */
 
 button {
     background-color: #2563eb;
@@ -307,10 +307,10 @@ footer {
 
 
 /* =================================
-    - BUTTONS AND LINKS
+     BUTTONS AND LINKS
    ================================= */
 
-/* 1. GENERAL BUTTON STYLING */
+/*  GENERAL BUTTON STYLING */
 button,
 .btn {
     display: inline-block;
@@ -327,7 +327,7 @@ button,
                 transform 0.2s ease;
 }
 
-/* 2. BUTTON HOVER EFFECT */
+/*  BUTTON HOVER EFFECT */
 button:hover,
 .btn:hover {
     background-color: #1e40af;
@@ -336,19 +336,19 @@ button:hover,
     text-decoration: none;
 }
 
-/* 3. BUTTON FOCUS EFFECT */
+/*  BUTTON FOCUS EFFECT */
 button:focus,
 .btn:focus {
     outline: 3px solid #93c5fd;
     outline-offset: 3px;
 }
 
-/* 4. PRIMARY BUTTON */
+/*  PRIMARY BUTTON */
 .btn-primary {
     background-color: #2563eb;
 }
 
-/* 5. SECONDARY BUTTON */
+/*  SECONDARY BUTTON */
 .btn-secondary {
     background-color: #64748b;
 }
@@ -357,7 +357,7 @@ button:focus,
     background-color: #475569;
 }
 
-/* 6. SUCCESS BUTTON */
+/*  SUCCESS BUTTON */
 .btn-success {
     background-color: #16a34a;
 }
@@ -366,7 +366,7 @@ button:focus,
     background-color: #15803d;
 }
 
-/* 7. DANGER BUTTON */
+/*  DANGER BUTTON */
 .btn-danger {
     background-color: #dc2626;
 }
@@ -375,7 +375,7 @@ button:focus,
     background-color: #b91c1c;
 }
 
-/* 8. DISABLED BUTTON */
+/*  DISABLED BUTTON */
 button:disabled,
 .btn:disabled {
     background-color: #9ca3af;
@@ -384,7 +384,7 @@ button:disabled,
     transform: none;
 }
 
-/* 9. GENERAL LINK STYLING */
+/*  GENERAL LINK STYLING */
 a {
     color: #2563eb;
     text-decoration: none;
@@ -396,13 +396,13 @@ a:hover {
     text-decoration: underline;
 }
 
-/* 10. BUTTON SPACING */
+/*  BUTTON SPACING */
 button + button,
 .btn + .btn {
     margin-left: 8px;
 }
 
-/* 11. MOBILE BUTTON STYLING */
+/*  MOBILE BUTTON STYLING */
 @media screen and (max-width: 480px) {
 
     button,
@@ -412,3 +412,691 @@ button + button,
     }
 }
 
+
+/* =================================
+    FORMS AND INPUTS
+   ================================= */
+
+/*  FORM CONTAINER */
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/*  FORM LABELS */
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+/*  INPUT FIELDS, SELECTS AND TEXTAREAS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+/*  INPUT FOCUS EFFECT */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/*  TEXTAREA */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/*  PLACEHOLDER TEXT */
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/*  FORM BUTTON */
+form button {
+    margin-top: 5px;
+}
+
+/*  CHECKBOX AND RADIO INPUTS */
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/*  FORM GROUP SPACING */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/*  MOBILE FORM STYLING */
+@media screen and (max-width: 480px) {
+
+    form {
+        padding: 0 10px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+/* =================================
+     QUIZ ARTICLE STYLING
+   ================================= */
+
+/* Style the section containing the quizzes */
+main section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Keep the section heading across all columns */
+main section:nth-of-type(2) h2 {
+    grid-column: 1 / -1;
+}
+
+/* Style individual quiz articles */
+main section:nth-of-type(2) article {
+    background-color: #ffffff;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Add hover effect */
+main section:nth-of-type(2) article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Style quiz descriptions and information */
+main section:nth-of-type(2) article p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Style quiz links as buttons */
+main section:nth-of-type(2) article a {
+    display: inline-block;
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+main section:nth-of-type(2) article a:hover {
+    background-color: #1e3a8a;
+}
+
+/* Tablet layout */
+@media screen and (max-width: 900px) {
+    main section:nth-of-type(2) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    main section:nth-of-type(2) {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =================================
+   CSS TASK 6 - QUIZ ASSESSMENT PAGE
+   ================================= */
+
+/* Quiz heading */
+main > h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Quiz description */
+main > p {
+    line-height: 1.7;
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+/* Quiz instructions */
+main > ul {
+    background-color: #eff6ff;
+    padding: 20px 20px 20px 40px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    line-height: 1.8;
+    color: #334155;
+}
+
+/* Horizontal separators */
+main > hr,
+form > hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+/* Individual question sections */
+form section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Question headings */
+form section h3 {
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+/* Question text */
+form section p {
+    color: #334155;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Radio buttons */
+form section input[type="radio"] {
+    accent-color: #1e40af;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Answer labels */
+form section label {
+    color: #475569;
+    cursor: pointer;
+    line-height: 2;
+}
+
+/* Answer hover effect */
+form section label:hover {
+    color: #1e40af;
+}
+
+/* Keyboard focus */
+form section input[type="radio"]:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 3px;
+}
+
+/* Submit button */
+form button[type="submit"] {
+    background-color: #1e40af;
+    color: #ffffff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Submit button hover */
+form button[type="submit"]:hover {
+    background-color: #1e3a8a;
+}
+
+/* Back link */
+main > a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main > a:hover {
+    text-decoration: underline;
+}
+
+/* Tablet screens */
+@media screen and (max-width: 768px) {
+    form section {
+        padding: 20px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 480px) {
+    form section {
+        padding: 15px;
+    }
+
+    form button[type="submit"] {
+        width: 100%;
+    }
+
+    main > ul {
+        padding-left: 35px;
+    }
+}
+
+
+/* =================================
+    QUIZ RESULTS PAGE
+   ================================= */
+
+/* Main results heading */
+main > h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Congratulations message */
+main > p {
+    color: #475569;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Results sections */
+main section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Section headings */
+main section h3 {
+    color: #1e40af;
+    margin-bottom: 18px;
+}
+
+/* Results information */
+main section p {
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Important result labels */
+main section strong {
+    color: #1e3a8a;
+}
+
+/* Quiz status */
+main section p strong {
+    font-weight: 700;
+}
+
+/* Horizontal separators */
+main > hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+/* Navigation links */
+main section a {
+    display: inline-block;
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+/* Navigation hover effect */
+main section a:hover {
+    color: #1e3a8a;
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+main section a:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 4px;
+}
+
+/* Tablet responsiveness */
+@media screen and (max-width: 768px) {
+    main section {
+        padding: 20px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 480px) {
+    main section {
+        padding: 15px;
+    }
+
+    main > p {
+        font-size: 15px;
+    }
+
+    main section p {
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
+   CSS TASK 8 - MY QUIZ ATTEMPTS PAGE
+   ================================= */
+
+/* Attempts page sections */
+main section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Main page heading */
+main section h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Section headings */
+main section h3 {
+    color: #1e40af;
+    margin-bottom: 18px;
+}
+
+/* Section paragraphs */
+main section p {
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Attempts table */
+main section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #ffffff;
+}
+
+/* Table headings */
+main section table thead th {
+    background-color: #1e40af;
+    color: #ffffff;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Table cells */
+main section table td {
+    padding: 14px 12px;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Alternate table row colours */
+main section table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Table row hover */
+main section table tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+/* View Result links */
+main section table a {
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main section table a:hover {
+    color: #1e3a8a;
+    text-decoration: underline;
+}
+
+/* Take Another Quiz link */
+main section > a {
+    display: inline-block;
+    background-color: #1e40af;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+main section > a:hover {
+    background-color: #1e3a8a;
+}
+
+/* Mobile table responsiveness */
+@media screen and (max-width: 768px) {
+    main section {
+        overflow-x: auto;
+    }
+
+    main section table {
+        min-width: 650px;
+    }
+}
+
+
+/* =================================
+   CSS TASK 9 - EDIT QUIZ PAGE
+   ================================= */
+
+/* Form field groups */
+main form fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+}
+
+/* Fieldset titles */
+main form legend {
+    color: #1e40af;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Form labels */
+main form label {
+    display: inline-block;
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Text inputs and number inputs */
+main form input[type="text"],
+main form input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+/* Text areas */
+main form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    resize: vertical;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
+
+/* Input focus effects */
+main form input:focus,
+main form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Answer option radio buttons */
+main form input[type="radio"] {
+    accent-color: #1e40af;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+/* Answer option labels */
+main form input[type="radio"] + label {
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+/* Answer option text fields */
+main form input[type="radio"] ~ input[type="text"] {
+    margin-top: 5px;
+}
+
+/* Answer options heading */
+main form fieldset p {
+    color: #334155;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+/* Buttons */
+main form button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Add and Remove Question buttons */
+main form button[type="button"] {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+main form button[type="button"]:hover {
+    background-color: #475569;
+}
+
+/* Save Changes button */
+main form button[type="submit"] {
+    background-color: #1e40af;
+    color: #ffffff;
+}
+
+main form button[type="submit"]:hover {
+    background-color: #1e3a8a;
+}
+
+/* Cancel link */
+main form a {
+    display: inline-block;
+    color: #dc2626;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+main form a:hover {
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+main form button:focus-visible,
+main form a:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Tablet responsiveness */
+@media screen and (max-width: 768px) {
+    main form fieldset {
+        padding: 20px;
+    }
+
+    main form legend {
+        font-size: 16px;
+    }
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 480px) {
+    main form fieldset {
+        padding: 15px;
+    }
+
+    main form input[type="text"],
+    main form input[type="number"],
+    main form textarea {
+        font-size: 14px;
+    }
+
+    main form button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    main form a {
+        margin-left: 0;
+        margin-top: 5px;
+    }
+}
