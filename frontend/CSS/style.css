@@ -801,4 +801,110 @@ main section a:focus-visible {
 }
 
 
+/* =================================
+   CSS TASK 8 - MY QUIZ ATTEMPTS PAGE
+   ================================= */
+
+/* Attempts page sections */
+main section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Main page heading */
+main section h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Section headings */
+main section h3 {
+    color: #1e40af;
+    margin-bottom: 18px;
+}
+
+/* Section paragraphs */
+main section p {
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Attempts table */
+main section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #ffffff;
+}
+
+/* Table headings */
+main section table thead th {
+    background-color: #1e40af;
+    color: #ffffff;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Table cells */
+main section table td {
+    padding: 14px 12px;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Alternate table row colours */
+main section table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Table row hover */
+main section table tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+/* View Result links */
+main section table a {
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main section table a:hover {
+    color: #1e3a8a;
+    text-decoration: underline;
+}
+
+/* Take Another Quiz link */
+main section > a {
+    display: inline-block;
+    background-color: #1e40af;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+main section > a:hover {
+    background-color: #1e3a8a;
+}
+
+/* Mobile table responsiveness */
+@media screen and (max-width: 768px) {
+    main section {
+        overflow-x: auto;
+    }
+
+    main section table {
+        min-width: 650px;
+    }
+}
 
