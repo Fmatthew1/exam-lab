@@ -694,4 +694,111 @@ main > a:hover {
 }
 
 
+/* =================================
+    QUIZ RESULTS PAGE
+   ================================= */
+
+/* Main results heading */
+main > h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Congratulations message */
+main > p {
+    color: #475569;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Results sections */
+main section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Section headings */
+main section h3 {
+    color: #1e40af;
+    margin-bottom: 18px;
+}
+
+/* Results information */
+main section p {
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Important result labels */
+main section strong {
+    color: #1e3a8a;
+}
+
+/* Quiz status */
+main section p strong {
+    font-weight: 700;
+}
+
+/* Horizontal separators */
+main > hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+/* Navigation links */
+main section a {
+    display: inline-block;
+    color: #1e40af;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+/* Navigation hover effect */
+main section a:hover {
+    color: #1e3a8a;
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+main section a:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 4px;
+}
+
+/* Tablet responsiveness */
+@media screen and (max-width: 768px) {
+    main section {
+        padding: 20px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 480px) {
+    main section {
+        padding: 15px;
+    }
+
+    main > p {
+        font-size: 15px;
+    }
+
+    main section p {
+        font-size: 14px;
+    }
+}
+
+
 
