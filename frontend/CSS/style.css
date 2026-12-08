@@ -238,7 +238,7 @@ textarea {
 }
 
 
-/* 8. BUTTON STYLING */
+/* BUTTON STYLING */
 
 button {
     background-color: #2563eb;
@@ -288,10 +288,10 @@ footer {
 
 
 /* =================================
-    - BUTTONS AND LINKS
+     BUTTONS AND LINKS
    ================================= */
 
-/* 1. GENERAL BUTTON STYLING */
+/*  GENERAL BUTTON STYLING */
 button,
 .btn {
     display: inline-block;
@@ -308,7 +308,7 @@ button,
                 transform 0.2s ease;
 }
 
-/* 2. BUTTON HOVER EFFECT */
+/*  BUTTON HOVER EFFECT */
 button:hover,
 .btn:hover {
     background-color: #1e40af;
@@ -317,19 +317,19 @@ button:hover,
     text-decoration: none;
 }
 
-/* 3. BUTTON FOCUS EFFECT */
+/*  BUTTON FOCUS EFFECT */
 button:focus,
 .btn:focus {
     outline: 3px solid #93c5fd;
     outline-offset: 3px;
 }
 
-/* 4. PRIMARY BUTTON */
+/*  PRIMARY BUTTON */
 .btn-primary {
     background-color: #2563eb;
 }
 
-/* 5. SECONDARY BUTTON */
+/*  SECONDARY BUTTON */
 .btn-secondary {
     background-color: #64748b;
 }
@@ -338,7 +338,7 @@ button:focus,
     background-color: #475569;
 }
 
-/* 6. SUCCESS BUTTON */
+/*  SUCCESS BUTTON */
 .btn-success {
     background-color: #16a34a;
 }
@@ -347,7 +347,7 @@ button:focus,
     background-color: #15803d;
 }
 
-/* 7. DANGER BUTTON */
+/*  DANGER BUTTON */
 .btn-danger {
     background-color: #dc2626;
 }
@@ -356,7 +356,7 @@ button:focus,
     background-color: #b91c1c;
 }
 
-/* 8. DISABLED BUTTON */
+/*  DISABLED BUTTON */
 button:disabled,
 .btn:disabled {
     background-color: #9ca3af;
@@ -365,7 +365,7 @@ button:disabled,
     transform: none;
 }
 
-/* 9. GENERAL LINK STYLING */
+/*  GENERAL LINK STYLING */
 a {
     color: #2563eb;
     text-decoration: none;
@@ -377,13 +377,13 @@ a:hover {
     text-decoration: underline;
 }
 
-/* 10. BUTTON SPACING */
+/*  BUTTON SPACING */
 button + button,
 .btn + .btn {
     margin-left: 8px;
 }
 
-/* 11. MOBILE BUTTON STYLING */
+/*  MOBILE BUTTON STYLING */
 @media screen and (max-width: 480px) {
 
     button,
@@ -395,17 +395,17 @@ button + button,
 
 
 /* =================================
-   CSS TASK 4 - FORMS AND INPUTS
+    FORMS AND INPUTS
    ================================= */
 
-/* 1. FORM CONTAINER */
+/*  FORM CONTAINER */
 form {
     width: 100%;
     max-width: 600px;
     margin: 20px auto;
 }
 
-/* 2. FORM LABELS */
+/*  FORM LABELS */
 label {
     display: block;
     margin-bottom: 7px;
@@ -413,7 +413,7 @@ label {
     color: #334155;
 }
 
-/* 3. INPUT FIELDS, SELECTS AND TEXTAREAS */
+/*  INPUT FIELDS, SELECTS AND TEXTAREAS */
 input,
 select,
 textarea {
@@ -428,7 +428,7 @@ textarea {
     color: #1e293b;
 }
 
-/* 4. INPUT FOCUS EFFECT */
+/*  INPUT FOCUS EFFECT */
 input:focus,
 select:focus,
 textarea:focus {
@@ -437,36 +437,36 @@ textarea:focus {
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-/* 5. TEXTAREA */
+/*  TEXTAREA */
 textarea {
     min-height: 120px;
     resize: vertical;
 }
 
-/* 6. PLACEHOLDER TEXT */
+/*  PLACEHOLDER TEXT */
 input::placeholder,
 textarea::placeholder {
     color: #94a3b8;
 }
 
-/* 7. FORM BUTTON */
+/*  FORM BUTTON */
 form button {
     margin-top: 5px;
 }
 
-/* 8. CHECKBOX AND RADIO INPUTS */
+/*  CHECKBOX AND RADIO INPUTS */
 input[type="checkbox"],
 input[type="radio"] {
     width: auto;
     margin-right: 8px;
 }
 
-/* 9. FORM GROUP SPACING */
+/*  FORM GROUP SPACING */
 .form-group {
     margin-bottom: 15px;
 }
 
-/* 10. MOBILE FORM STYLING */
+/*  MOBILE FORM STYLING */
 @media screen and (max-width: 480px) {
 
     form {
@@ -480,4 +480,75 @@ input[type="radio"] {
         padding: 10px;
     }
 }
+
+
+/* =================================
+     QUIZ ARTICLE STYLING
+   ================================= */
+
+/* Style the section containing the quizzes */
+main section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Keep the section heading across all columns */
+main section:nth-of-type(2) h2 {
+    grid-column: 1 / -1;
+}
+
+/* Style individual quiz articles */
+main section:nth-of-type(2) article {
+    background-color: #ffffff;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Add hover effect */
+main section:nth-of-type(2) article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Style quiz descriptions and information */
+main section:nth-of-type(2) article p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Style quiz links as buttons */
+main section:nth-of-type(2) article a {
+    display: inline-block;
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+main section:nth-of-type(2) article a:hover {
+    background-color: #1e3a8a;
+}
+
+/* Tablet layout */
+@media screen and (max-width: 900px) {
+    main section:nth-of-type(2) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    main section:nth-of-type(2) {
+        grid-template-columns: 1fr;
+    }
+}
+
 
