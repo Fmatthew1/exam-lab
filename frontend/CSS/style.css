@@ -908,3 +908,176 @@ main section > a:hover {
     }
 }
 
+
+/* =================================
+   CSS TASK 9 - EDIT QUIZ PAGE
+   ================================= */
+
+/* Form field groups */
+main form fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+}
+
+/* Fieldset titles */
+main form legend {
+    color: #1e40af;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Form labels */
+main form label {
+    display: inline-block;
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Text inputs and number inputs */
+main form input[type="text"],
+main form input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+/* Text areas */
+main form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    resize: vertical;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+}
+
+/* Input focus effects */
+main form input:focus,
+main form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Answer option radio buttons */
+main form input[type="radio"] {
+    accent-color: #1e40af;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+/* Answer option labels */
+main form input[type="radio"] + label {
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+/* Answer option text fields */
+main form input[type="radio"] ~ input[type="text"] {
+    margin-top: 5px;
+}
+
+/* Answer options heading */
+main form fieldset p {
+    color: #334155;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+/* Buttons */
+main form button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Add and Remove Question buttons */
+main form button[type="button"] {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+main form button[type="button"]:hover {
+    background-color: #475569;
+}
+
+/* Save Changes button */
+main form button[type="submit"] {
+    background-color: #1e40af;
+    color: #ffffff;
+}
+
+main form button[type="submit"]:hover {
+    background-color: #1e3a8a;
+}
+
+/* Cancel link */
+main form a {
+    display: inline-block;
+    color: #dc2626;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+main form a:hover {
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+main form button:focus-visible,
+main form a:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Tablet responsiveness */
+@media screen and (max-width: 768px) {
+    main form fieldset {
+        padding: 20px;
+    }
+
+    main form legend {
+        font-size: 16px;
+    }
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 480px) {
+    main form fieldset {
+        padding: 15px;
+    }
+
+    main form input[type="text"],
+    main form input[type="number"],
+    main form textarea {
+        font-size: 14px;
+    }
+
+    main form button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    main form a {
+        margin-left: 0;
+        margin-top: 5px;
+    }
+}
