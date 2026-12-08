@@ -393,3 +393,91 @@ button + button,
     }
 }
 
+
+/* =================================
+   CSS TASK 4 - FORMS AND INPUTS
+   ================================= */
+
+/* 1. FORM CONTAINER */
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* 2. FORM LABELS */
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+/* 3. INPUT FIELDS, SELECTS AND TEXTAREAS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+/* 4. INPUT FOCUS EFFECT */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* 5. TEXTAREA */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* 6. PLACEHOLDER TEXT */
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* 7. FORM BUTTON */
+form button {
+    margin-top: 5px;
+}
+
+/* 8. CHECKBOX AND RADIO INPUTS */
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* 9. FORM GROUP SPACING */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* 10. MOBILE FORM STYLING */
+@media screen and (max-width: 480px) {
+
+    form {
+        padding: 0 10px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
