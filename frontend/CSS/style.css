@@ -285,3 +285,111 @@ footer {
     padding: 20px;
     margin-top: 40px;
 }
+
+
+/* =================================
+    - BUTTONS AND LINKS
+   ================================= */
+
+/* 1. GENERAL BUTTON STYLING */
+button,
+.btn {
+    display: inline-block;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.2s ease;
+}
+
+/* 2. BUTTON HOVER EFFECT */
+button:hover,
+.btn:hover {
+    background-color: #1e40af;
+    color: white;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* 3. BUTTON FOCUS EFFECT */
+button:focus,
+.btn:focus {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* 4. PRIMARY BUTTON */
+.btn-primary {
+    background-color: #2563eb;
+}
+
+/* 5. SECONDARY BUTTON */
+.btn-secondary {
+    background-color: #64748b;
+}
+
+.btn-secondary:hover {
+    background-color: #475569;
+}
+
+/* 6. SUCCESS BUTTON */
+.btn-success {
+    background-color: #16a34a;
+}
+
+.btn-success:hover {
+    background-color: #15803d;
+}
+
+/* 7. DANGER BUTTON */
+.btn-danger {
+    background-color: #dc2626;
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+/* 8. DISABLED BUTTON */
+button:disabled,
+.btn:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+/* 9. GENERAL LINK STYLING */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* 10. BUTTON SPACING */
+button + button,
+.btn + .btn {
+    margin-left: 8px;
+}
+
+/* 11. MOBILE BUTTON STYLING */
+@media screen and (max-width: 480px) {
+
+    button,
+    .btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
