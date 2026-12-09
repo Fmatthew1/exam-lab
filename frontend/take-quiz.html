@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Take Quiz - ExamLab</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script type="module" src="take-quiz.js"></script>
 </head>
 <body>
 
@@ -22,12 +23,9 @@
 
     <main>
 
-        <h2>Introduction to Python Quiz</h2>
-
-        <p>
-            Test your knowledge of Python programming.
-            Read each question carefully and select one answer.
-        </p>
+        <h2 id="quiz-title">Take Quiz</h2>
+        <p id="quiz-description" hidden></p>
+        <p id="page-status" role="status" hidden></p>
 
         <p><strong>Instructions:</strong></p>
 
@@ -40,154 +38,14 @@
 
         <hr>
 
-        <form action="#" method="post">
+        <form id="take-quiz-form" method="post" hidden>
+            <div id="quiz-questions"></div>
 
-            <section>
-                <h3>Question 1</h3>
+            <div class="form-actions">
+                <button type="submit" disabled>Submit Quiz</button>
+            </div>
 
-                <p>Which keyword is used to display output in Python?</p>
-
-                <input
-                    type="radio"
-                    id="q1_a"
-                    name="question_1"
-                    value="A"
-                    required
-                >
-                <label for="q1_a">A. display()</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q1_b"
-                    name="question_1"
-                    value="B"
-                >
-                <label for="q1_b">B. print()</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q1_c"
-                    name="question_1"
-                    value="C"
-                >
-                <label for="q1_c">C. show()</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q1_d"
-                    name="question_1"
-                    value="D"
-                >
-                <label for="q1_d">D. output()</label>
-
-            </section>
-
-            <hr>
-
-            <section>
-                <h3>Question 2</h3>
-
-                <p>Which data type is used to store whole numbers in Python?</p>
-
-                <input
-                    type="radio"
-                    id="q2_a"
-                    name="question_2"
-                    value="A"
-                    required
-                >
-                <label for="q2_a">A. float</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q2_b"
-                    name="question_2"
-                    value="B"
-                >
-                <label for="q2_b">B. str</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q2_c"
-                    name="question_2"
-                    value="C"
-                >
-                <label for="q2_c">C. int</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q2_d"
-                    name="question_2"
-                    value="D"
-                >
-                <label for="q2_d">D. bool</label>
-
-            </section>
-
-            <hr>
-
-            <section>
-                <h3>Question 3</h3>
-
-                <p>Which symbol is used to write a comment in Python?</p>
-
-                <input
-                    type="radio"
-                    id="q3_a"
-                    name="question_3"
-                    value="A"
-                    required
-                >
-                <label for="q3_a">A. //</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q3_b"
-                    name="question_3"
-                    value="B"
-                >
-                <label for="q3_b">B. &lt;!-- --&gt;</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q3_c"
-                    name="question_3"
-                    value="C"
-                >
-                <label for="q3_c">C. #</label>
-
-                <br>
-
-                <input
-                    type="radio"
-                    id="q3_d"
-                    name="question_3"
-                    value="D"
-                >
-                <label for="q3_d">D. **</label>
-
-            </section>
-
-            <br>
-
-            <button type="submit">Submit Quiz</button>
-
+            <p id="submit-status" role="status" hidden></p>
         </form>
 
         <br>
