@@ -1,4 +1,4 @@
-fastapi[all]
+fastapi
 uvicorn[standard]
 sqlalchemy
 python-dotenv
@@ -6,3 +6,4 @@ pydantic
 pymysql
 bcrypt
 pytest
+pydantic[email]
