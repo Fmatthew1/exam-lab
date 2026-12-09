@@ -1,6 +1,6 @@
 
 /* =================================
-   QUIZMASTER - MAIN CSS STYLESHEET
+   ExamLab - MAIN CSS STYLESHEET
    ================================= */
 
 
@@ -62,7 +62,7 @@ header nav ul li a:hover {
     NAVIGATION AND LAYOUT
    ================================= */
 
-/* 1. NAVIGATION BAR */
+/*  NAVIGATION BAR */
 header {
     display: flex;
     justify-content: space-between;
@@ -71,7 +71,7 @@ header {
     gap: 15px;
 }
 
-/* 2. NAVIGATION LIST */
+/*  NAVIGATION LIST */
 header nav ul {
     display: flex;
     align-items: center;
@@ -82,7 +82,7 @@ header nav ul {
     margin: 0;
 }
 
-/* 3. NAVIGATION LINKS */
+/*  NAVIGATION LINKS */
 header nav ul li {
     list-style: none;
 }
@@ -100,20 +100,20 @@ header nav ul li a:hover {
     text-decoration: none;
 }
 
-/* 4. MAIN PAGE LAYOUT */
+/*  MAIN PAGE LAYOUT */
 main {
     width: 90%;
     max-width: 1100px;
     margin: 30px auto;
 }
 
-/* 5. SECTION SPACING */
+/*  SECTION SPACING */
 section {
     margin-bottom: 25px;
     padding: 25px;
 }
 
-/* 6. RESPONSIVE NAVIGATION */
+/*  RESPONSIVE NAVIGATION */
 @media screen and (max-width: 768px) {
 
     header {
@@ -132,7 +132,7 @@ section {
     }
 }
 
-/* 7. SMALL MOBILE SCREENS */
+/*  SMALL MOBILE SCREENS */
 @media screen and (max-width: 480px) {
 
     header h1 {
@@ -155,7 +155,7 @@ section {
 
 
 
-/* 5. MAIN CONTENT STYLING */
+/*  MAIN CONTENT STYLING */
 
 main {
     max-width: 1100px;
@@ -181,7 +181,7 @@ h3 {
 }
 
 
-/* 6. LINK STYLING */
+/*  LINK STYLING */
 
 a {
     color: #2563eb;
@@ -192,7 +192,7 @@ a:hover {
 }
 
 
-/* 7. FORM STYLING */
+/*  FORM STYLING */
 
 form {
     width: 100%;
@@ -255,7 +255,7 @@ button:hover {
 }
 
 
-/* 9. TABLE STYLING */
+/*  TABLE STYLING */
 
 table {
     width: 100%;
@@ -482,47 +482,49 @@ input[type="radio"] {
 }
 
 
+
 /* =================================
-     QUIZ ARTICLE STYLING
+   QUIZ ARTICLE STYLING
    ================================= */
 
-/* Style the section containing the quizzes */
-main section:nth-of-type(2) {
+/* Quiz list layout */
+.quiz-list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-/* Keep the section heading across all columns */
-main section:nth-of-type(2) h2 {
+/* Quiz list heading */
+.quiz-list > h2 {
     grid-column: 1 / -1;
 }
 
-/* Style individual quiz articles */
-main section:nth-of-type(2) article {
+/* Individual quiz articles */
+.quiz-list article {
     background-color: #ffffff;
     padding: 22px;
     border: 1px solid #e2e8f0;
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
-/* Add hover effect */
-main section:nth-of-type(2) article:hover {
+/* Article hover */
+.quiz-list article:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* Style quiz descriptions and information */
-main section:nth-of-type(2) article p {
+/* Quiz descriptions */
+.quiz-list article p {
     color: #64748b;
     line-height: 1.6;
     margin-bottom: 12px;
 }
 
-/* Style quiz links as buttons */
-main section:nth-of-type(2) article a {
+/* Quiz links */
+.quiz-list article a {
     display: inline-block;
     background-color: #1d4ed8;
     color: #ffffff;
@@ -533,24 +535,23 @@ main section:nth-of-type(2) article a {
     transition: background-color 0.3s ease;
 }
 
-main section:nth-of-type(2) article a:hover {
+.quiz-list article a:hover {
     background-color: #1e3a8a;
 }
 
-/* Tablet layout */
+/* Tablet */
 @media screen and (max-width: 900px) {
-    main section:nth-of-type(2) {
+    .quiz-list {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* Mobile layout */
+/* Mobile */
 @media screen and (max-width: 600px) {
-    main section:nth-of-type(2) {
+    .quiz-list {
         grid-template-columns: 1fr;
     }
 }
-
 
 /* =================================
    CSS TASK 6 - QUIZ ASSESSMENT PAGE
@@ -802,7 +803,7 @@ main section a:focus-visible {
 
 
 /* =================================
-   CSS TASK 8 - MY QUIZ ATTEMPTS PAGE
+    MY QUIZ ATTEMPTS PAGE
    ================================= */
 
 /* Attempts page sections */
@@ -897,20 +898,15 @@ main section > a:hover {
     background-color: #1e3a8a;
 }
 
-/* Mobile table responsiveness */
 @media screen and (max-width: 768px) {
     main section {
         overflow-x: auto;
-    }
-
-    main section table {
-        min-width: 650px;
     }
 }
 
 
 /* =================================
-   CSS TASK 9 - EDIT QUIZ PAGE
+    EDIT QUIZ PAGE
    ================================= */
 
 /* Form field groups */
@@ -965,11 +961,18 @@ main form textarea {
 }
 
 /* Input focus effects */
-main form input:focus,
+/* Text input focus */
+main form input:not([type="radio"]):focus,
 main form textarea:focus {
     outline: none;
     border-color: #2563eb;
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Radio button keyboard focus */
+main form input[type="radio"]:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
 }
 
 /* Answer option radio buttons */
